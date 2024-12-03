@@ -1,0 +1,1 @@
+Words commonly associated with operating systems have been listed below in the format: Word - Definition.
