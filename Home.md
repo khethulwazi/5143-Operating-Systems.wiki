@@ -1,8 +1,6 @@
 Welcome to the 5143-Operating-Systems wiki!
 
-<section data-background-gradient="linear-gradient(to bottom, #283b95, #17b2c3)">
-  <h2>🐟</h2>
-</section>
-<section data-background-gradient="radial-gradient(#283b95, #17b2c3)">
-  <h2>🐳</h2>
+<section data-background-video="https://static.slid.es/site/homepage/v1/homepage-video-editor.mp4"
+          data-background-video-loop data-background-video-muted>
+  <h2>Video</h2>
 </section>
