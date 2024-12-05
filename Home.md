@@ -2,7 +2,7 @@
 
 ---
 
-<h1>Welcome to the 5143-Operating-Systems wiki</h1>
+<h1>Welcome to the $\color{red}{\text{5143-Operating-Systems}}$ wiki</h1>
 
 *
 *
