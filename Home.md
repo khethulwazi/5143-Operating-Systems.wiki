@@ -4,7 +4,11 @@
 
 <h1>Welcome to the $\color{red}{\text{5143-Operating-Systems}}$ wiki</h1>
 
-<h2>Operating systems is Awesome!</h2>
+
+<h2 align=center>This wiki is still under construction!</h2>
+
+![work in progress](https://res.cloudinary.com/codier/image/upload/w_384/iai0p5j9cuszzpqxdmws.gif)
+<img align="right" src="https://res.cloudinary.com/codier/image/upload/w_384/iai0p5j9cuszzpqxdmws.gif">
 
 ---
 
