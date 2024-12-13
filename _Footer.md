@@ -1,6 +1,4 @@
-# Operating System Basics
-
-1. **Operating System Basics**
+##1. **Operating System Basics**
    - Kernel
    - System Calls
    - User Mode vs. Kernel Mode
